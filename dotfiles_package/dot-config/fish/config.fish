@@ -14,6 +14,10 @@ if status is-interactive
     bind ctrl-f false
     bind ctrl-y accept-autosuggestion
 
+    set VISUAL "nvim"
+    export VISUAL
+    set PATH "$HOME/.local/bin:$PATH"
+
     abbr --add vi nvim
     abbr --add dn d n
     abbr --add dc d c
