@@ -1,0 +1,110 @@
+{
+  config,
+  pkgs,
+  ...
+}: {
+  imports = [
+    /etc/nixos/hardware-configuration.nix
+  ];
+
+  nixpkgs.config.allowUnfree = true;
+  programs = {
+    firefox.enable = true;
+    fish.enable = true;
+    mango.enable = true;
+    neovim.enable = true;
+    nix-ld.enable = true;
+    noctalia.enable = true;
+    steam.enable = true;
+  };
+  environment.systemPackages = with pkgs; [
+    alacritty
+    clang
+    discord
+    git
+    gtk4
+    krita
+    nodejs
+    polychromatic
+    ripgrep
+    rustup
+    stow
+    tree-sitter
+    unzip
+  ];
+
+  security.rtkit.enable = true;
+  services = {
+    printing.enable = true;
+    pipewire = {
+      enable = true;
+      alsa.enable = true;
+      alsa.support32Bit = true;
+      pulse.enable = true;
+      jack.enable = true;
+    };
+    xserver.videoDrivers = ["nvidia"];
+  };
+
+  users.users."starskater" = {
+    isNormalUser = true;
+    extraGroups = ["wheel" "networkmanager" "openrazer"];
+    shell = pkgs.fish;
+  };
+
+  fonts = {
+    enableDefaultPackages = true;
+    packages = with pkgs; [
+      nerd-fonts.hack
+    ];
+  };
+
+  boot.loader = {
+    limine.enable = true;
+    efi.canTouchEfiVariables = true;
+  };
+
+  networking = {
+    hostName = "ares";
+    networkmanager.enable = true;
+  };
+
+  nix = {
+    settings = {
+      auto-optimise-store = true;
+      experimental-features = ["nix-command" "flakes"];
+    };
+    gc = {
+      automatic = true;
+      dates = "weekly";
+      options = "--delete-older-than 14d";
+    };
+  };
+
+  time.timeZone = "America/Los_Angeles";
+  i18n = {
+    defaultLocale = "en_US.UTF-8";
+    extraLocaleSettings = {
+      LC_ADDRESS = "en_US.UTF-8";
+      LC_IDENTIFICATION = "en_US.UTF-8";
+      LC_MEASUREMENT = "en_US.UTF-8";
+      LC_MONETARY = "en_US.UTF-8";
+      LC_NAME = "en_US.UTF-8";
+      LC_NUMERIC = "en_US.UTF-8";
+      LC_PAPER = "en_US.UTF-8";
+      LC_TELEPHONE = "en_US.UTF-8";
+      LC_TIME = "en_US.UTF-8";
+    };
+  };
+
+  hardware = {
+    graphics.enable = true;
+    openrazer.enable = true;
+    nvidia = {
+      open = true;
+      modesetting.enable = true;
+    };
+  };
+
+  system.stateVersion = "26.11";
+}
