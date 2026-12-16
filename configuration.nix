@@ -23,6 +23,7 @@
     discord
     git
     gtk4
+    keepassxc
     krita
     nodejs
     polychromatic
