@@ -22,6 +22,7 @@
     alacritty
     clang
     discord
+    e2fsprogs
     git
     gtk4
     keepassxc
