@@ -16,6 +16,7 @@
     nix-ld.enable = true;
     noctalia.enable = true;
     steam.enable = true;
+    virt-manager.enable = true;
   };
   environment.systemPackages = with pkgs; [
     alacritty
@@ -34,6 +35,7 @@
     tree-sitter
     unzip
   ];
+  virtualisation.libvirtd.enable = true;
 
   security.rtkit.enable = true;
   services = {
@@ -50,7 +52,7 @@
 
   users.users."starskater" = {
     isNormalUser = true;
-    extraGroups = ["wheel" "networkmanager" "openrazer"];
+    extraGroups = ["wheel" "networkmanager" "openrazer" "libvirtd"];
     shell = pkgs.fish;
   };
 
