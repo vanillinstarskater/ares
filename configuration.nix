@@ -26,6 +26,7 @@
     keepassxc
     krita
     nodejs
+    openssh
     polychromatic
     ripgrep
     rustup
