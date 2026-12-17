@@ -23,6 +23,7 @@
     clang
     discord
     e2fsprogs
+    feh
     git
     gtk4
     keepassxc
