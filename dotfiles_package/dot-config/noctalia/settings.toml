@@ -170,6 +170,7 @@ font_family = "Hack Nerd Font"
 offline_mode = true
 polkit_agent = true
 popup_shadows = false
+time_format = "{:%I:%M%p}"
 
 [shell.animation]
 speed = 3.0000000447034836
