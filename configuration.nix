@@ -41,6 +41,7 @@
   security.rtkit.enable = true;
   services = {
     printing.enable = true;
+    blueman.enable = true;
     pipewire = {
       enable = true;
       alsa.enable = true;
@@ -105,6 +106,7 @@
   hardware = {
     graphics.enable = true;
     openrazer.enable = true;
+    bluetooth.enable = true;
     nvidia = {
       open = true;
       modesetting.enable = true;
