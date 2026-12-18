@@ -15,6 +15,22 @@
     neovim.enable = true;
     nix-ld.enable = true;
     noctalia.enable = true;
+    obs-studio = {
+      enable = true;
+      package = (
+        pkgs.obs-studio.override {
+          cudaSupport = true;
+        }
+      );
+      plugins = with pkgs.obs-studio-plugins; [
+        obs-backgroundremoval
+        obs-gstreamer
+        obs-pipewire-audio-capture
+        obs-vaapi
+        obs-vkcapture
+        wlrobs
+      ];
+    };
     steam.enable = true;
     virt-manager.enable = true;
   };
