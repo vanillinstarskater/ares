@@ -9,8 +9,8 @@ end
 -- Putting plugins in another file, because that's a mess
 require("plugins")
 
--- And lua_ls needs extra configuration to work with embedded lua, like Neovim's config
-require("lua_ls_config")
+-- Overrides to the default LSP configurations
+require("lsp_configuration")
 
 -- Configure things when an LSP server connects
 do

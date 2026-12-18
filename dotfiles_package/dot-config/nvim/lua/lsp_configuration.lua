@@ -1,3 +1,4 @@
+-- lua_ls needs extra configuration to work with embedded lua, like Neovim's config
 vim.lsp.config("lua_ls", {
 	on_init = function(client)
 		client.server_capabilities.documentFormattingProvider = false
@@ -29,4 +30,11 @@ vim.lsp.config("lua_ls", {
 			format = { enable = false },
 		},
 	},
+})
+
+-- Override nil_ls, since I use alejandra for formatting nix instead
+vim.lsp.config("nil_ls", {
+	on_init = function(client)
+		client.server_capabilities.documentFormattingProvider = false
+	end,
 })
