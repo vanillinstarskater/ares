@@ -37,6 +37,7 @@
   environment.systemPackages = with pkgs; [
     alacritty
     ardour
+    audacity
     clang
     discord
     e2fsprogs
