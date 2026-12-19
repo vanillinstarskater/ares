@@ -36,6 +36,7 @@
   };
   environment.systemPackages = with pkgs; [
     alacritty
+    ardour
     clang
     discord
     e2fsprogs
