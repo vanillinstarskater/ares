@@ -51,6 +51,7 @@
     rustup
     stow
     tree-sitter
+    unar
     unzip
   ];
   virtualisation.libvirtd.enable = true;
