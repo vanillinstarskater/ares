@@ -49,6 +49,7 @@
     nodejs
     openssh
     polychromatic
+    prismlauncher
     ripgrep
     rustup
     stow
