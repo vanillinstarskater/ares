@@ -48,6 +48,7 @@
     krita
     nodejs
     openssh
+    pavucontrol
     polychromatic
     prismlauncher
     ripgrep
