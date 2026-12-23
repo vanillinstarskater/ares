@@ -56,6 +56,7 @@
     tree-sitter
     unar
     unzip
+    uv
   ];
   virtualisation.libvirtd.enable = true;
 
