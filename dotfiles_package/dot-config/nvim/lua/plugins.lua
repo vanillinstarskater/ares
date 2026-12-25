@@ -84,6 +84,7 @@ do
 		format_on_save = {},
 		formatters_by_ft = {
 			nix = { "alejandra" },
+			python = { "ruff_fix", "ruff_organize_imports", "ruff_format" },
 		},
 		default_format_opts = { lsp_format = "fallback" },
 	})
