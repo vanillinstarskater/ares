@@ -111,6 +111,8 @@ do
 	require("barbar").setup({})
 	local opts = { noremap = true, silent = true }
 	vim.keymap.set("n", "<leader>c", "<cmd>BufferClose<LF>", opts)
+	vim.keymap.set("n", "[b", "<cmd>BufferPrevious<LF>")
+	vim.keymap.set("n", "]b", "<cmd>BufferNext<LF>")
 end
 
 -- Snippets
