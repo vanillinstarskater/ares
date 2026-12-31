@@ -43,6 +43,7 @@
     e2fsprogs
     feh
     git
+    go
     gtk4
     keepassxc
     krita
