@@ -37,6 +37,7 @@
     discord
     e2fsprogs
     feh
+    gcc
     git
     gnumake
     go
