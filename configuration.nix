@@ -57,6 +57,7 @@
     unzip
     uv
     xorriso
+    zip
   ];
   virtualisation.libvirtd.enable = true;
 
