@@ -43,6 +43,7 @@
     e2fsprogs
     feh
     git
+    gnumake
     go
     gtk4
     keepassxc
