@@ -50,6 +50,7 @@
     polychromatic
     prismlauncher
     ripgrep
+    ruby_4_0
     rustup
     stow
     tree-sitter
