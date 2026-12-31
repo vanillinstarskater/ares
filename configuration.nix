@@ -56,6 +56,7 @@
     unar
     unzip
     uv
+    xorriso
   ];
   virtualisation.libvirtd.enable = true;
 
