@@ -94,6 +94,7 @@
 
   networking = {
     hostName = "ares";
+    firewall.enable = false;
     networkmanager.enable = true;
   };
 
