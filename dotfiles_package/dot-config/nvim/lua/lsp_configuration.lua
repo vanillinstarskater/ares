@@ -38,3 +38,14 @@ vim.lsp.config("nil_ls", {
 		client.server_capabilities.documentFormattingProvider = false
 	end,
 })
+
+-- This diagnostic is useless, and it's incredibly annoying to work on platform-specific code for another OS with it graying out and underlining everything I'm working on
+vim.lsp.config("rust_analyzer", {
+	settings = {
+		["rust-analyzer"] = {
+			diagnostics = {
+				disabled = { "inactive_code" },
+			},
+		},
+	},
+})
